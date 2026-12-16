@@ -1,0 +1,17 @@
+﻿row,site_or_app,platform,environment,media_type,reach_m,floor_cpm_inr,language,identity_review,language_clean,language_status,publisher_group,device_scope,supply_evidence,dv360_deal,review_notes
+1,JioHotstar,Mobile OTT,"App, OTT",Video,330.0,218,"Hindi, English",True,"English, Hindi",Reported,JioHotstar,Mobile,Not investigated,Unverified,Verify mobile reach and overlap with CTV.
+2,JioHotstar,CTV,CTV,Video,130.4,260,"Hindi, English",True,"English, Hindi",Reported,JioHotstar,Connected TV,Not investigated,Unverified,Confirm whether reach represents viewers or households.
+3,facebook.com,Web,Web/mWeb,Display,315.0,80,English,False,English,Reported,facebook.com,Desktop/Mobile - split unknown,Not investigated,Unverified,Verify Facebook web inventory access through DV360.
+4,whatsapp.com,Web,Web/mWeb,Display,45.0,150,English,False,English,Reported,whatsapp.com,Desktop/Mobile - split unknown,Not investigated,Unverified,Validate WhatsApp web display placement and buying route.
+5,Netflix,CTV,CTV,Video,30.0,650,"Hindi, English",False,"English, Hindi",Reported,Netflix,Connected TV,Supported in eligible markets,Unverified,Confirm India-specific ad-supported CTV availability.
+6,bhaskar.com,Web,Web/mWeb,Display,31.5,60,Marathi,True,Marathi,Needs verification,Bhaskar,Desktop/Mobile - split unknown,Not investigated,Unverified,Verify Marathi classification and mobile web reach.
+7,Dainik Bhaskar,App,App,Display,22.5,60,Hindi,True,Hindi,Reported,Bhaskar,App - device unverified,Authorised app sellers declared,Unverified,Confirm app package ID and placement eligibility.
+8,Zee News,App,App,Display,9.0,60,Punjabi,False,Punjabi,Needs verification,Zee News,App - device unverified,Not investigated,Unverified,Verify Punjabi language and exact app identity.
+9,ndtv.com,Web,Web/mWeb,Display,45.0,80,English,True,English,Reported,NDTV,Desktop/Mobile - split unknown,Not investigated,Unverified,Check audience overlap with other NDTV properties.
+10,ndtv.in,Web,Web/mWeb,Display,18.0,60,English,True,"English, Hindi",Hindi observed; English unverified,NDTV,Desktop/Mobile - split unknown,Authorised sellers declared,Unverified,Hindi content observed. Verify placement language.
+11,NDTV,App,App,Display,12.2,80,"English, Hindi",True,"English, Hindi",Reported,NDTV,App - device unverified,Not investigated,Unverified,Confirm app identity and cross-platform overlap.
+12,Way2News,App,App,Display,13.5,60,Telugu,True,Telugu,Reported,Way2News,App - device unverified,Not investigated,Unverified,Check app identity against row 13.
+13,Way2News - Short News App,Mobile OTT,"App, OTT",Video,10.0,60,"Telugu, Tamil, + Hindi",True,"Hindi, Tamil, Telugu",Needs verification,Way2News,Mobile,Not investigated,Unverified,"Verify OTT classification, video placement and languages."
+14,dailyhunt.in,Web,Web/mWeb,Display,13.5,60,Multilingual,False,Multilingual,Needs verification,dailyhunt.in,Desktop/Mobile - split unknown,Not investigated,Unverified,Replace generic multilingual label with verified languages.
+15,Roblox,App,App,Display,7.2,60,English,False,English,Reported,Roblox,App - device unverified,Not investigated,Unverified,Verify inventory format and age-targeting eligibility.
+16,sarkariresult.com,Web,Web/mWeb,Display,27.0,60,Hindi,False,Hindi,Reported,sarkariresult.com,Desktop/Mobile - split unknown,Not investigated,Unverified,Verify content category and mobile inventory availability.

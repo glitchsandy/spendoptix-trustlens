@@ -1,0 +1,6 @@
+﻿rank,issue,affected_rows,impact,action
+1,Unverified inventory availability,"3, 4, 5 (priority checks)",Campaign may fail to activate,Verify market eligibility and deal access
+2,Missing audience targeting data,All 16,Incorrect audience selection,Collect joint demographic and geographic data
+3,Language metadata quality,"6, 8, 10, 13, 14",Missed or irrelevant inventory,Verify languages and standardise tags
+4,Unverified reach and audience overlap,"All; especially 1-2, 6-7, 9-13",Inflated reach forecasts,Define reach methodology and deduplicate audiences
+5,Ambiguous device and platform classification,"3, 4, 6, 9, 10, 13, 14, 16",Incorrect mobile inventory selection,"Separate device, environment and format"
